@@ -1,0 +1,560 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E4F0FF;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo-nama {
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 10px;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar .active {
+    background: white;
+    color: #628ECB;
+    border-radius: 30px;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+.home {
+    background-image: url('../assets/home/DSC_0114.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    padding-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-content {
+    text-align: center;
+    color: #fff;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    font-family: 'Rubik Mono One', sans-serif;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 16px;
+    font-family: 'roboto', sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* =========================
+   KEGIATAN SECTION
+========================= */
+.kegiatan-section {
+    padding: 80px 20px;
+}
+
+.kegiatan-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.kegiatan-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.kegiatan-title {
+    font-size: 32px;
+    color: #628ECB;
+    font-family: 'roboto', sans-serif;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.kegiatan-underline {
+    width: 300px;
+    height: 3px;
+    background: #000000;
+    margin: 0 auto 20px;
+    border-radius: 2px;
+}
+
+.kegiatan-subtitle {
+    font-size: 15px;
+    color: #333;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* GRID */
+.kegiatan-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.12);
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.18);
+}
+
+.card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* BODY */
+.card-body {
+    padding: 20px 22px;
+}
+
+/* LABEL */
+.card-label {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.card-label span {
+    background: #628ECB;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-family: 'Archivo Black', sans-serif;
+}
+
+/* TITLE */
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    color: #2b4c76;
+    line-height: 1.3;
+    margin-bottom: 6px;
+}
+
+/* SUBTITLE */
+.card-sub {
+    font-size: 14px;
+    color: #6f6f6f;
+    margin-bottom: 14px;
+}
+
+/* INFO */
+.card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.card-info p {
+    font-size: 14px;
+    color: #4a4a4a;
+}
+
+.card-info i {
+    color: #67c26f; /* Hijau seperti foto */
+    margin-right: 8px;
+}
+/* =========================
+   FOOTER SECTION
+========================= */
+.footer {
+    background: #5E7FA8;
+    padding: 60px 20px 30px;
+    margin-top: 50px;
+}
+
+.footer-konten {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-medsos {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-himasi {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-himasi img {
+    width: 50px;
+    height: 50px;
+}
+
+.footer-himasi h3 {
+    font-size: 18px;
+    font-family: 'poppins', sans-serif;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+}
+
+.footer-park {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.footer-sosmed {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-sosmed h5 {
+    font-size: 14px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    color: #fff;
+    margin: 0;
+}
+
+.sosmed-line {
+    width: 100px;
+    height: 2px;
+    background-color: #fff;
+}
+
+.sosmed-icon {
+    display: flex;
+    gap: 12px;
+}
+
+.sosmed-icon a {
+    color: #fff;
+    font-size: 18px;
+    background-color: transparent;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.sosmed-icon a:hover {
+    color: #E4F0FF;
+}
+
+.footer-kontak {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-kontak h5 {
+    font-size: 14px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    color: #fff;
+    margin: 0;
+}
+
+.kontak-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.kontak-icon a {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-family: 'roboto', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.kontak-icon a:hover {
+    color: #E4F0FF;
+}
+
+.kontak-icon a i {
+    flex-shrink: 0;
+    width: 18px;
+    text-align: center;
+    margin-top: 2px;
+}
+
+.kontak-icon p {
+    margin: 0;
+}
+
+.footer-by {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-lineby {
+    display: none;
+}
+
+.footer-by a {
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    font-family: 'roboto', sans-serif;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-by a:hover {
+    color: #E4F0FF;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 1024px) {
+    .header {
+        padding: 15px 50px;
+    }
+
+    .kegiatan-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .kegiatan-title {
+        font-size: 28px;
+    }
+
+    .footer-park {
+        gap: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 30px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+
+    .home {
+        height: auto;
+        padding: 80px 20px 60px;
+    }
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+    }
+
+    .kegiatan-section {
+        padding: 40px 15px;
+    }
+
+    .kegiatan-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .card-img {
+        height: 200px;
+    }
+
+    .kegiatan-title {
+        font-size: 24px;
+    }
+
+    .kegiatan-underline {
+        width: 200px;
+    }
+
+    .kegiatan-subtitle {
+        font-size: 14px;
+    }
+
+    .footer-medsos {
+        flex-direction: column;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    .footer-park {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        padding: 12px 15px;
+    }
+
+    .logo-nama {
+        font-size: 14px;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .home-content h1 {
+        font-size: 24px;
+    }
+
+    .home-content p {
+        font-size: 12px;
+    }
+
+    .kegiatan-section {
+        padding: 30px 10px;
+    }
+
+    .kegiatan-title {
+        font-size: 20px;
+    }
+
+    .kegiatan-underline {
+        width: 150px;
+        margin: 0 auto 15px;
+    }
+
+    .kegiatan-subtitle {
+        font-size: 13px;
+    }
+
+    .card-img {
+        height: 150px;
+    }
+
+    .card-content {
+        padding: 15px;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+
+    .card-subtitle {
+        font-size: 12px;
+    }
+
+    .card-info {
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .card-label span {
+        font-size: 10px;
+        padding: 4px 10px;
+    }
+
+    .footer-himasi h3 {
+        font-size: 16px;
+    }
+
+    .footer-sosmed h5,
+    .footer-kontak h5 {
+        font-size: 13px;
+    }
+
+    .kontak-icon a {
+        font-size: 12px;
+    }
+
+    .footer-by a {
+        font-size: 12px;
+    }
+}
